@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login / Register</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="welcome-side">
+    <div class="welcome-text">
+      <h1>WELCOME<br>BACK!</h1>
+    </div>
+  </div>
+
+  <!-- Login Form -->
+  <div class="form-wrapper login-active" id="loginForm">
+    <div class="form-box1">
+      <h2>Login</h2>
+
+      <div class="input-group username">
+        <input type="text" placeholder="Username" />
+      </div>
+
+      <div class="input-group password">
+        <input type="password" placeholder="Password" />
+      </div>
+
+      <button class="btn" id="btnLogin">Login</button>
+
+      <div class="loading" id="loadingText">Login...</div>
+
+      <div class="switch-text">
+        Don't have an account? <a href="#" id="goToRegister">Sign Up</a>
+      </div>
+    </div>
+  </div>
+
+  <form id="registerForm" class="form-wrapper register-form">
+    <div class="form-box">
+      <div class="switch-text" style="margin-bottom: 1rem;">
+      </div>
+      <h2>Create Account</h2>
+
+      <div class="input-group username">
+        <input type="text" id="username" placeholder="Username" required />
+        <small id="usernameError"></small>
+      </div>
+
+      <div class="input-group">
+        <input type="email" id="email" placeholder="Email" required />
+        <small id="emailError"></small>
+      </div>
+
+      <div class="input-group password">
+        <input type="password" id="password" placeholder="Password" required />
+        <small id="passwordError"></small>
+      </div>
+
+      <div class="input-group password">
+        <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+        <small id="confirmPasswordError"></small>
+      </div>
+
+      <div class="input-group">
+        <input type="number" id="age" placeholder="Age" required />
+        <small id="ageError"></small>
+      </div>
+
+      <div class="input-group">
+        <label style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; color: #e2e8f0;">
+          <input type="checkbox" id="terms" />
+          I agree to the Terms & Conditions 
+        
+          
+        </label>
+         <a href="#" id="goToLogin">back to Login</a>
+        <small id="termsError"></small>
+      </div>
+
+      <button class="btn" type="submit" id="btnRegister">Register</button>
+
+      <div class="loading" id="registerLoading">Creating account...</div>
+      <div id="successMsg" class="success-msg"></div>
+
+      <div class="switch-text">
+        
+      </div>
+    </div>
+  </form>
+
+  <script src="./app.js"></script>
+</body>
+</html>
